@@ -1,0 +1,392 @@
+*{
+  text-decoration: none;
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  margin: 0px;
+  padding:0px; 
+  font-family:'comic sans ms' ;
+}
+.wrapper {
+  width: 1001px;
+  margin: auto;
+  position: relative;
+}
+.logo a {
+  font-size: 35px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 800;
+  color: #1f3b72;
+  float: left;
+}
+
+.menu {
+  float: right;
+  margin: 0px;
+}
+nav {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  line-height: 80px;
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0px;
+  background-color: #9ebef8;
+  z-index: 1;
+}
+nav ul{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  gap: 25px;
+}
+nav ul li{
+  float: left;
+}
+nav ul li a {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  padding: 0px 20px 0px 20px;
+  text-decoration: none;
+}
+nav ul li a:hover{
+  text-decoration: underline;
+}
+
+a.tbl-one {
+  background: #145f7a;
+  border-radius: 20px;
+  margin-top: 20px;
+  padding: 10px 15px 10px 15px;
+  color: aliceblue;
+  cursor: pointer;
+  font-weight: bold;
+}
+a.tbl-one:hover{
+  background: #FAA533;
+  text-decoration: none ;
+  transform: scale(14.5px);
+}
+
+.Pilihan{
+  text-align: center;
+  font-size: 32px;
+  color: #2f80ed;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: rgba(74, 112, 235, 0.737);
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 kolom kanan & kiri */
+  gap: 20px; /* Jarak antar kotak */
+  align-items: start; /* Agar tinggi kotak tidak saling tarik saat dibuka */
+}
+
+/* Desain Kartu Memanjang Horizontal */
+.card {
+  background: linear-gradient(135deg, #65d5fa 0%, #4b91ec 100%);
+  border-radius: 15px;
+  padding: 18px 22px;
+  color: #ffffff;
+  box-shadow: 0 4px 12px #80b0f033;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(47, 128, 237, 0.3);
+}
+
+/* Bagian Atas Kartu: Gambar + Judul + Panah Sejajar */
+.card-header {
+  display: flex;
+  align-items: center; /* Membuat gambar, teks, dan panah sejajar tengah secara vertikal */
+  justify-content: space-between;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.card-header img {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.3);
+  flex-shrink: 0; /* Mencegah gambar mengecil */
+}
+
+.card-title {
+  flex-grow: 1; /* Mengisi ruang tengah di antara gambar dan panah */
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #0f172a; /* Warna teks gelap agar kontras dengan biru muda */
+}
+
+/* Tombol Panah */
+.arrow-btn {
+  width: 32px;
+  height: 32px;
+  background-color: #ffffff;
+  color: #2f80ed;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* Rotasi panah saat terbuka */
+.card.active .arrow-btn {
+  transform: rotate(180deg);
+}
+
+/* Bagian Penjelasan di Bawah Judul */
+.card-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, margin-top 0.35s ease, padding-top 0.35s ease;
+  text-align: left; /* Teks rapi rata kiri */
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+/* Saat kartu diklik/terbuka */
+.card.active .card-body {
+  max-height: 300px; /* Cukup tinggi untuk menampung paragraf */
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+section{
+  margin: 0px;
+  display: flex;
+  margin-bottom: 20px;
+  margin-top: 0px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 0px;
+}
+section img {
+  width: 500px;
+  margin-right: 40px;
+  
+}
+section .kolom {
+  flex: 1;
+  margin-right: 30px;
+}
+.kolom {
+  margin-top: 50px;
+  margin-bottom: 0px;
+}
+.kolom .deskripsi {
+  font-size: 20px;
+  font-weight: bold;
+  font-family:  'comic sans ms' ;
+  color: #1f3b72;
+  text-align: center;
+}
+h2{
+  font-family: 'comic sans ms';
+  font-weight: 700;
+  font-size: 45px;
+  margin-bottom: 30px;
+  color: #1f3b72;
+  width: 100%;
+  line-height: 50px;
+  text-align: center;
+}
+.gambar{
+  margin-top: 0px;
+  width: 500px;
+  height: 350px;
+  border-radius: 30px;
+  box-shadow: 0 10px 20px #3b8eec;
+}
+a.tbl-one {
+  background: #0BA6DF;
+  border-radius: 20px;
+  margin-top: 20px;
+  padding: 10px 15px 10px 15px;
+  color: aliceblue;
+  cursor: pointer;
+  font-weight: bold;
+}
+a.tbl-one:hover{
+  background: #9fc7fc;
+  text-decoration: none ;
+}
+a.tbl-two{
+  background: #0BA6DF;
+  border-radius: 20px;
+  margin-top: 20px;
+  padding: 10px 20px 10px 20px;
+  color: aliceblue;
+  cursor: pointer;
+  font-weight: bold;
+}
+p{
+  margin: 10px 0px 10px 0px;
+  padding: 10px 0px 10px 0px;
+}
+a.tbl-two:hover{
+  background: #839ae6;
+  text-decoration: none;
+}
+
+
+/* Services Section */
+.services {
+    padding: 100px 0;
+    color: #f8f6f5;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.service-card {
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    background-color: #3b8cf7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+}
+
+
+/* Mengatur agar isi di dalam summary (gambar & judul) tersusun vertikal ke bawah */
+.service-card summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    list-style: none; /* Menghilangkan panah hitam bawaan browser */
+    cursor: pointer;
+}
+
+/* Menghilangkan panah bawaan khusus di browser Chrome/Safari */
+.service-card summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Mengatur ukuran gambar agar konsisten dengan kartu kanan */
+.service-card .service-icon img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* Mengatur judul agar rapi seperti "Gado-gado" */
+.service-card summary h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+/* Mengatur posisi & jarak ikon panah putih */
+.ikon-panah {
+    font-size: 12px;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+
+/* Memutar ikon panah ke atas saat penjelasan sedang dibuka */
+details[open] .ikon-panah {
+    transform: rotate(180deg);
+}
+
+/* Saat kartu diklik/terbuka */
+.card.active .card-body {
+  max-height: 300px; /* Cukup tinggi untuk menampung paragraf */
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.contact { 
+  background: #9ebef8;
+  padding: 30px 0px 30px 0px;
+}
+.footer{
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+.footer-section {
+  flex: 1;
+  width: 200px;
+  margin: 10px auto;
+}
+h4 a{
+  font-family: 'comic sans ms';
+  font-weight: 800;
+  font-size: 20px;
+  margin-bottom: 0px;
+  color: #411ab7;
+  width: 100%;
+  line-height: 20px;
+}
+#copyright{
+  text-align: center;
+  width: 100%;
+  padding: 30px 0px 30px 0px;
+  margin-top: 0px;
+} 
+@media screen and (max-width: 991.98px) {
+  .wrapper{
+    width: 90%;
+  }
+  .logo a {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+  nav.menu{
+    width: 100%;
+    margin: 0;
+  }
+  nav.menu ul{
+    text-align: center;
+    margin: auto;
+    line-height: 60px;
+  }
+  nav .menu ul li{
+    display: inline-block;
+    float: none;
+  }
+  section{
+  display: block;  
+  }
+  section img{
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  }
